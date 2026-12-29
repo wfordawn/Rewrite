@@ -1,14 +1,40 @@
 #!name=OKX 直连
-#!desc=OKX REST / WebSocket API 域名按直连处理，不经过代理
+#!desc=OKX（欧易）官网、App、REST API、WebSocket 域名全部走 DIRECT，不走代理
 #!author=@wfordawn
 #!tag=网络
 #!icon=https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png
 #!date=2026-12-29
-
-# REST: openapi.okx.com / www.okx.com
-# WS: ws.okx.com / wspap.okx.com / wsus.okx.com / wseea.okx.com
-# 账户区域域名：us.okx.com / eea.okx.com / tr.okx.com
+#!homepage=https://www.okx.com/docs-v5/en/
 
 [Rule]
+# ===== OKX 官方主域名（覆盖官网 / App / 区域站 / REST / WebSocket） =====
+# REST（2026-05-20 起官方推荐）: https://openapi.okx.com
+# 生产 WebSocket（443）: wss://ws.okx.com/ws/v5/{public,private,business}
+# 演示盘 WebSocket（443）: wss://wspap.okx.com/ws/v5/{public,private,business}
+# 区域 WS: wseea.okx.com / wsus.okx.com / wseeapap.okx.com / wsuspap.okx.com
+# 旧 REST: https://www.okx.com 仍可用；官方提示 8443 端口 2027-01-11 停用，WSS 改走 443
 DOMAIN-SUFFIX,okx.com,DIRECT
-DOMAIN-SUFFIX,okex.com,DIRECT
+
+# ===== OKX 备用镜像 / DNS / 周边域名 =====
+DOMAIN-SUFFIX,okx-dns.com,DIRECT
+DOMAIN-SUFFIX,okx-dns1.com,DIRECT
+DOMAIN-SUFFIX,okx-dns2.com,DIRECT
+DOMAIN-SUFFIX,okx-doh.com,DIRECT
+DOMAIN-SUFFIX,okx-httpdns.com,DIRECT
+DOMAIN-SUFFIX,okx.ac,DIRECT
+DOMAIN-SUFFIX,okx.cab,DIRECT
+DOMAIN-SUFFIX,okx.pro,DIRECT
+DOMAIN-SUFFIX,okx.reise,DIRECT
+DOMAIN-SUFFIX,oklink.com,DIRECT
+DOMAIN-SUFFIX,xlayer.tech,DIRECT
+
+# ===== App 静态资源 / 钱包 API / 深链（精确域名） =====
+DOMAIN,d1pplp9e0zqlzg.cloudfront.net,DIRECT
+DOMAIN,okg.sjv.io,DIRECT
+DOMAIN,oklink.gitbook.io,DIRECT
+DOMAIN,okx.onelink.me,DIRECT
+DOMAIN,static.coinall.ltd,DIRECT
+DOMAIN,static.jingyunyilian.com,DIRECT
+DOMAIN,wallet.okex.org,DIRECT
+DOMAIN,wallet.ouxyi.cash,DIRECT
+DOMAIN,wsdexpri.coinall.ltd,DIRECT
