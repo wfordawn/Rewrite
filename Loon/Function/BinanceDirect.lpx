@@ -1,16 +1,49 @@
 #!name=币安 直连
-#!desc=Binance 现货 / U 本位 / 币本位 REST 与 WebSocket 域名按直连处理，不经过代理
+#!desc=Binance（币安）官网、App、现货 / 合约 / 期权 REST API 与 WebSocket 域名全部走 DIRECT，不走代理
 #!author=@wfordawn
 #!tag=网络
 #!icon=https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png
 #!date=2026-12-29
-
-# REST: api.binance.com / api1-4.binance.com / fapi.binance.com / dapi.binance.com
-# WS: stream.binance.com / fstream.binance.com / dstream.binance.com / ws-api.binance.com
-# 行情数据：data-api.binance.vision / data-stream.binance.vision
+#!homepage=https://developers.binance.com/
 
 [Rule]
+# ===== 官方主域名（覆盖现货、U 本位 / 币本位合约、期权、统一账户与行情 API） =====
+# 现货 REST: https://api.binance.com（备用 api-gcp / api1~api4.binance.com）
+# 现货 WebSocket: wss://stream.binance.com:9443 或 :443；wss://ws-api.binance.com:443/ws-api/v3
+# U 本位合约: https://fapi.binance.com；wss://fstream.binance.com；wss://ws-fapi.binance.com
+# 币本位合约: https://dapi.binance.com；wss://dstream.binance.com；wss://ws-dapi.binance.com
+# 期权: https://eapi.binance.com；wss://fstream.binance.com/{public,market,private}
+# 统一账户: https://papi.binance.com
+# 公共行情: https://data-api.binance.vision；wss://data-stream.binance.vision
 DOMAIN-SUFFIX,binance.com,DIRECT
 DOMAIN-SUFFIX,binance.vision,DIRECT
-DOMAIN-SUFFIX,bnbstatic.com,DIRECT
+
+# ===== 币安官方镜像 / App / 静态资源 / 风控与推送域名 =====
+DOMAIN-SUFFIX,binance.charity,DIRECT
+DOMAIN-SUFFIX,binance.cloud,DIRECT
+DOMAIN-SUFFIX,binance.co,DIRECT
+DOMAIN-SUFFIX,binance.info,DIRECT
+DOMAIN-SUFFIX,binance.me,DIRECT
+DOMAIN-SUFFIX,binance.org,DIRECT
 DOMAIN-SUFFIX,binance.us,DIRECT
+DOMAIN-SUFFIX,binanceapi.com,DIRECT
+DOMAIN-SUFFIX,binancecnt.com,DIRECT
+DOMAIN-SUFFIX,binancefuture.com,DIRECT
+DOMAIN-SUFFIX,binancezh.info,DIRECT
+DOMAIN-SUFFIX,bmwweb.solutions,DIRECT
+DOMAIN-SUFFIX,bnappweb.black,DIRECT
+DOMAIN-SUFFIX,bnbchain.org,DIRECT
+DOMAIN-SUFFIX,bnbstatic.com,DIRECT
+DOMAIN-SUFFIX,bnbzh.ac,DIRECT
+DOMAIN-SUFFIX,bsappapi.com,DIRECT
+DOMAIN-SUFFIX,bscdnweb.com,DIRECT
+DOMAIN-SUFFIX,bscdnweb.me,DIRECT
+DOMAIN-SUFFIX,saasexch.cc,DIRECT
+DOMAIN-SUFFIX,saasexch.co,DIRECT
+DOMAIN-SUFFIX,saasexch.com,DIRECT
+DOMAIN-SUFFIX,saasexch.info,DIRECT
+DOMAIN-SUFFIX,saasexch.io,DIRECT
+
+# ===== AppsFlyer 归因（仅币安租户，精确域名） =====
+DOMAIN,zftksc.cdn-settings.appsflyersdk.com,DIRECT
+DOMAIN,zftksc.launches.appsflyersdk.com,DIRECT
