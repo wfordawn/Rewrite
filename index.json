@@ -1303,7 +1303,7 @@
       "file": "Loon/Function/OKXDirect.lpx",
       "icon": "https://wfordawn.github.io/Rewrite/icons/apps/OKXDirect.png",
       "tag": "网络",
-      "size": 1612,
+      "size": 1614,
       "sections": [
         "Rule(21)"
       ],
@@ -1320,7 +1320,7 @@
       "file": "Loon/Function/BinanceDirect.lpx",
       "icon": "https://wfordawn.github.io/Rewrite/icons/apps/BinanceDirect.png",
       "tag": "网络",
-      "size": 2187,
+      "size": 2193,
       "sections": [
         "Rule(28)"
       ],
