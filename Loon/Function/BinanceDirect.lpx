@@ -1,0 +1,16 @@
+#!name=币安 直连
+#!desc=Binance 现货 / U 本位 / 币本位 REST 与 WebSocket 域名按直连处理，不经过代理
+#!author=@wfordawn
+#!tag=网络
+#!icon=https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png
+#!date=2026-12-29
+
+# REST: api.binance.com / api1-4.binance.com / fapi.binance.com / dapi.binance.com
+# WS: stream.binance.com / fstream.binance.com / dstream.binance.com / ws-api.binance.com
+# 行情数据：data-api.binance.vision / data-stream.binance.vision
+
+[Rule]
+DOMAIN-SUFFIX,binance.com,DIRECT
+DOMAIN-SUFFIX,binance.vision,DIRECT
+DOMAIN-SUFFIX,bnbstatic.com,DIRECT
+DOMAIN-SUFFIX,binance.us,DIRECT
