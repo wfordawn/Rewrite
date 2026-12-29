@@ -1298,14 +1298,14 @@
     },
     {
       "name": "OKX 直连",
-      "desc": "OKX REST / WebSocket API 域名直连，不经过代理",
+      "desc": "OKX（欧易）官网、App、REST API、WebSocket 域名全部走 DIRECT，不走代理",
       "category": "Function",
       "file": "Loon/Function/OKXDirect.lpx",
       "icon": "https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png",
       "tag": "网络",
-      "size": 464,
+      "size": 1612,
       "sections": [
-        "Rule(2)"
+        "Rule(21)"
       ],
       "scripts": 0,
       "external": [],
@@ -1315,14 +1315,14 @@
     },
     {
       "name": "币安 直连",
-      "desc": "Binance 现货 / U 本位 / 币本位 REST 与 WebSocket 域名直连，不经过代理",
+      "desc": "Binance（币安）官网、App、现货 / 合约 / 期权 REST API 与 WebSocket 域名全部走 DIRECT，不走代理",
       "category": "Function",
       "file": "Loon/Function/BinanceDirect.lpx",
       "icon": "https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png",
       "tag": "网络",
-      "size": 656,
+      "size": 2187,
       "sections": [
-        "Rule(4)"
+        "Rule(28)"
       ],
       "scripts": 0,
       "external": [],
