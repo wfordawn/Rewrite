@@ -1301,7 +1301,7 @@
       "desc": "OKX（欧易）官网、App、REST API、WebSocket 域名全部走 DIRECT，不走代理",
       "category": "Function",
       "file": "Loon/Function/OKXDirect.lpx",
-      "icon": "https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png",
+      "icon": "https://wfordawn.github.io/Rewrite/icons/apps/OKXDirect.png",
       "tag": "网络",
       "size": 1612,
       "sections": [
@@ -1318,7 +1318,7 @@
       "desc": "Binance（币安）官网、App、现货 / 合约 / 期权 REST API 与 WebSocket 域名全部走 DIRECT，不走代理",
       "category": "Function",
       "file": "Loon/Function/BinanceDirect.lpx",
-      "icon": "https://raw.githubusercontent.com/wfordawn/Rewrite/master/docs/icons/apps/generic.png",
+      "icon": "https://wfordawn.github.io/Rewrite/icons/apps/BinanceDirect.png",
       "tag": "网络",
       "size": 2187,
       "sections": [
