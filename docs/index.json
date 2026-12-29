@@ -2,7 +2,7 @@
   "author": "ddgksf2013",
   "upstream": "https://github.com/ddgksf2013/Rewrite",
   "format": "Loon plugin (.lpx)",
-  "count": 69,
+  "count": 71,
   "plugins": [
     {
       "name": "开屏广告拦截合集",
@@ -1282,6 +1282,40 @@
       ],
       "scripts": 1,
       "external": []
+    },
+    {
+      "name": "OKX 直连",
+      "desc": "OKX（欧易）官网、App、REST API、WebSocket 域名全部走 DIRECT，不走代理",
+      "category": "Function",
+      "file": "Loon/Function/OKXDirect.lpx",
+      "icon": "https://wfordawn.github.io/Rewrite/icons/apps/OKXDirect.png",
+      "tag": "网络",
+      "size": 1612,
+      "sections": [
+        "Rule(21)"
+      ],
+      "scripts": 0,
+      "external": [],
+      "iconSource": "app",
+      "author": "@wfordawn",
+      "versionDate": "2026-12-29"
+    },
+    {
+      "name": "币安 直连",
+      "desc": "Binance（币安）官网、App、现货 / 合约 / 期权 REST API 与 WebSocket 域名全部走 DIRECT，不走代理",
+      "category": "Function",
+      "file": "Loon/Function/BinanceDirect.lpx",
+      "icon": "https://wfordawn.github.io/Rewrite/icons/apps/BinanceDirect.png",
+      "tag": "网络",
+      "size": 2187,
+      "sections": [
+        "Rule(28)"
+      ],
+      "scripts": 0,
+      "external": [],
+      "iconSource": "app",
+      "author": "@wfordawn",
+      "versionDate": "2026-12-29"
     }
   ]
 }
