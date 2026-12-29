@@ -1,4 +1,4 @@
-#!name=OKX 直连
+#!name=OKX
 #!desc=OKX（欧易）官网、App、REST API、WebSocket 域名全部走 DIRECT，不走代理
 #!author=@wfordawn
 #!tag=网络
